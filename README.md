@@ -220,8 +220,10 @@ GND  ---| GND                |
 
 ---
 
-## Expected Output
+## Output
 <img width="912" height="749" alt="image" src="https://github.com/user-attachments/assets/2e1d9ff0-b0c2-4b9e-ad92-4ba430cd2bd4" />
+
+<img width="720" height="1600" alt="WhatsApp Image 2026-12-03 at 11 05 58 AM" src="https://github.com/user-attachments/assets/dacd8813-ae5f-4a64-b738-8a9579645756" />
 
 
 ### Low Water Level
